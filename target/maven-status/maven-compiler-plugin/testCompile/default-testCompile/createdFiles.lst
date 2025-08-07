@@ -1,0 +1,6 @@
+ExtentReport\ExtentReport.class
+GAuthSubscriptionScenarios\GAuthSubscription_TS003_UserCapabilityForVz12month.class
+GAuthSubscriptionScenarios\GAuthSubscription_TS002_CreateUserCapabilities.class
+com\excel\utility\Xls_Reader.class
+GAuthSubscriptionScenarios\GAuthSubscription_TS001_CreateUser.class
+TestDataUtility\TestUtil.class

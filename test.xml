@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="GAuthSubscription">
+    <test name="Regression">
+    <parameter name="browser" value="chrome" />
+         <classes>
+             <class name="gAuthSubscriptions.scenarios.test.GAuthSubscription_TC1_CreateUser"/>
+             <class name="gAuthSubscriptions.scenarios.test.GAuthSubscription_TC2_CreateUserCapabilities"/>
+             <class name="gAuthSubscriptions.scenarios.test.GAuthSubscription_TC3_UserCapabilitiesForVz12month"/>
+             <class name="gAuthSubscriptions.scenarios.test.GAuthSubscription_TC4_UserCapabilitiesForVz6month"/>
+             <class name="gAuthSubscriptions.scenarios.test.GAuthSubscription_TC5_UserCapabilitiesForVz3month"/>
+            <class name="gAuthSubscriptions.scenarios.test.GAuthSubscription_TC6_UserCapabilitiesForVzForcedToBill"/>
+             <class name="gAuthSubscriptions.scenarios.test.GAuthSubscription_TC7_UserCapabilitiesForVzPaid"/>
+             <class name="gAuthSubscriptions.scenarios.test.GAuthSubscriptions_TC8_UserCapabilitiesForVzRollToBill"/>
+             <class name="gAuthSubscriptions.scenarios.test.GAuthSubscriptions_TC9_DeletingUserCapabilities"/>
+             <class name="gAuthSubscriptions.scenarios.test.GAuthSubscriptions_TC10_DeletingUser"/>
+          </classes>
+     </test> <!-- Test -->
+</suite> <!-- Suite -->
